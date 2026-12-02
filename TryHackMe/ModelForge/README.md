@@ -204,13 +204,13 @@ uid=0(root) gid=0(root) groups=0(root)
 
 ## 🚩 Flag'ler
 
-> Flag değerleri örneğe özeldir; kendi oturumundaki değerlerle doldur.
+> Flag değerleri **bilerek gizlenmiştir** — spoiler olmasın, herkes kendi çözsün. Aşağıda yalnızca **konumları** verilmiştir.
 
 | # | Konum | Değer |
 | :--- | :--- | :--- |
-| 1 | `/srv/app/flag1.txt` (container) | `________` |
-| 2 | `modelsvc` ev dizini (host) | `________` |
-| 3 | `/root/` (host, root) | `________` |
+| 1 | `/srv/app/flag1.txt` (container) | 🚩 *gizli* |
+| 2 | `modelsvc` ev dizini (host) | 🚩 *gizli* |
+| 3 | `/root/` (host, root) | 🚩 *gizli* |
 
 ---
 [← Ana Sayfaya Dön](../../README.md)
