@@ -19,11 +19,23 @@ Her platform kendi klasörü altında, her makine/oda ise kendi alt klasöründe
 
 ---
 
+## 📝 Notlar & Cheat-Sheet'ler
+
+Her yeni konuya başlarken aldığım temel notlar — tekrar ve hızlı referans için.
+
+| Not | Konu | Oku |
+| :--- | :--- | :--- |
+| **Cloud Pentest 101** | AWS, Cognito, IAM, DynamoDB temelleri; bulut pentest zihniyeti | [Notu Oku](./Notlar/Cloud-Pentest-101.md) |
+
+---
+
 ## 📁 Klasör Yapısı
 
 ```text
 write-up/
 ├── README.md
+├── Notlar/
+│   └── Cloud-Pentest-101.md
 └── TryHackMe/
     ├── Beach Bar/
     │   └── README.md
